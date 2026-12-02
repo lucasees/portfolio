@@ -29,6 +29,16 @@ const PROYECTOS = [
     principal: true,
   },
   {
+    titulo: "Medios digitales de San Juan: qué publican y qué se busca",
+    pregunta: "¿Lo que publican los medios de San Juan coincide con lo que la gente busca en Google?",
+    cifra: "62%",
+    cifraTexto: "del interés de búsqueda medido en San Juan es de servicio (clima, ANSES, zonda), pero esos temas ocupan el 21% de las notas de Diario de Cuyo, Tiempo de San Juan y Telesol.",
+    datos: "Datos reales · 343.368 notas + Google Trends",
+    stack: "Python · pandas · SQL Server · Power BI",
+    github: "https://github.com/lucasees/proyecto7-medios-san-juan",
+    imagen: "imagenes/medios-san-juan.png",
+  },
+  {
     titulo: "Mapa de Inversión Inmobiliaria de Valencia",
     pregunta: "¿Qué barrios de Valencia cuestan más de lo que deberían?",
     cifra: "−8,3%",
