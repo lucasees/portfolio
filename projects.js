@@ -29,6 +29,16 @@ const PROYECTOS = [
     principal: true,
   },
   {
+    titulo: "El empleo en San Juan, 1996–2026",
+    pregunta: "¿Cuánto cambió el empleo en San Juan y qué tamaño tiene lo que viene?",
+    cifra: "+92%",
+    cifraTexto: "de empleo privado registrado entre 2003 y 2025, con un máximo en 2013. El pico de obra de Vicuña (entre 10.000 y 12.000 trabajadores, según la empresa) equivale, más o menos, a toda la construcción registrada de hoy.",
+    datos: "Datos reales · Ministerio de Trabajo, 1996–2026",
+    stack: "Python · pandas · SQL Server · Power BI",
+    github: "https://github.com/lucasees/proyecto8-mineria-san-juan",
+    imagen: "imagenes/empleo-san-juan.png",
+  },
+  {
     titulo: "Medios digitales de San Juan: qué publican y qué se busca",
     pregunta: "¿Lo que publican los medios de San Juan coincide con lo que la gente busca en Google?",
     cifra: "62%",
